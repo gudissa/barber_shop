@@ -1,0 +1,145 @@
+{
+    "common": {
+        "dashboard": "Dashboard",
+        "pos": "POS System",
+        "team": "Team",
+        "services": "Services",
+        "expenses": "Expenses",
+        "payroll": "Payroll",
+        "work_log": "Work Log",
+        "users": "Admin Accounts",
+        "logout": "Logout",
+        "search": "Search management data...",
+        "active": "Active",
+        "operator": "Operator",
+        "save": "Save Changes",
+        "cancel": "Cancel",
+        "loading": "Loading..."
+    },
+    "auth": {
+        "login_title": "Management Authorization",
+        "login_subtitle": "Secure entry to your professional operations.",
+        "username": "System Username",
+        "password": "Access Password",
+        "login_button": "Enter Console"
+    },
+    "dashboard": {
+        "title": "Business Intelligence",
+        "subtitle": "Real-time look at your shop's heartbeat.",
+        "gross_revenue": "Total Shop Revenue",
+        "total_commissions": "Barber Commissions",
+        "net_income": "Net Shop Income",
+        "total_expenses": "Total Expenses",
+        "daily_revenue": "Daily Revenue",
+        "active_barbers": "Active Barbers",
+        "services_today": "Services Today",
+        "catalogue_size": "Catalogue Size",
+        "live_pulse": "Live Pulse",
+        "revenue_trajectory": "Revenue Trajectory"
+    },
+    "work_log": {
+        "title": "Operational Log",
+        "subtitle": "Detailed record of every service performed.",
+        "time_date": "Time & Date",
+        "personnel": "Personnel",
+        "treatment": "Treatment",
+        "gross_price": "Gross Price",
+        "commission": "Commission",
+        "shop_share": "Shop Share",
+        "status": "Status",
+        "recorded": "Recorded"
+    },
+    "pos": {
+        "title": "Elite POS Terminal",
+        "subtitle": "Process new grooming sessions with precision.",
+        "customer": "Customer Identity",
+        "select_service": "Select Treatment",
+        "select_barber": "Assign Professional",
+        "add_line": "Add Session Line",
+        "cart_summary": "Transaction Summary",
+        "empty_cart": "No sessions selected yet.",
+        "total_payable": "Total Amount Payable",
+        "process": "Execute Transaction",
+        "success": "Transaction synchronized with ledger."
+    },
+    "employees": {
+        "title": "Team Management",
+        "subtitle": "Manage your elite roster of barbers and staff.",
+        "onboard": "Onboard Staff",
+        "active_duty": "Active Duty",
+        "table": {
+            "identity": "Member Identity",
+            "role": "Role & Access",
+            "com_rate": "Com. Rate",
+            "contact": "Contact",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "modal": {
+            "title_create": "Onboard Professional",
+            "title_edit": "Staff Profile",
+            "subtitle_create": "Add a new elite member to your management system.",
+            "subtitle_edit": "Update the details for this member.",
+            "label_name": "Legal Designation",
+            "label_role": "Department Role",
+            "label_com": "Com. Level (%)",
+            "label_phone": "Direct Contact",
+            "label_status": "Active Status",
+            "button_create": "Complete Authorization",
+            "button_edit": "Synchronize Record"
+        },
+        "roles": {
+            "barber": "Master Barber",
+            "cashier": "Operations Cashier",
+            "admin": "System Administrator"
+        }
+    },
+    "services": {
+        "title": "Service Catalogue",
+        "subtitle": "Define and price your grooming treatments.",
+        "add": "New Treatment",
+        "active_count": "Active Treatments",
+        "table": {
+            "service": "Treatment Name",
+            "category": "Category",
+            "price": "Base Rate",
+            "com_split": "Com. Split",
+            "status": "Status"
+        }
+    },
+    "expenses": {
+        "title": "Financial Outflow",
+        "subtitle": "Track shop operational costs and overhead.",
+        "add": "Record Expense",
+        "monthly_total": "Monthly Total",
+        "table": {
+            "date": "Date",
+            "description": "Description",
+            "category": "Category",
+            "amount": "Amount",
+            "recorded_by": "Recorded By"
+        }
+    },
+    "payroll": {
+        "title": "Payroll Terminal",
+        "subtitle": "Audit and settle barber commissions.",
+        "pending_total": "Total Pending Payouts",
+        "issue_payout": "Issue Payout",
+        "cards": {
+            "accrued": "Total Accrued",
+            "paid": "Total Paid",
+            "pending": "Net Pending"
+        }
+    },
+    "users": {
+        "title": "Management Accounts",
+        "subtitle": "Configure system access and administrative roles.",
+        "setup_needed": "Setup Needed",
+        "encrypted": "Encrypted",
+        "table": {
+            "profile": "User Profile",
+            "auth": "Auth Status",
+            "authority": "Role Authority"
+        }
+    }
+}

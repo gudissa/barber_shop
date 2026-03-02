@@ -1,0 +1,145 @@
+{
+    "common": {
+        "dashboard": "ዳሽቦርድ",
+        "pos": "የሽያጭ ስርዓት",
+        "team": "ቡድን",
+        "services": "አገልግሎቶች",
+        "expenses": "ወጪዎች",
+        "payroll": "የክፍያ ዝርዝር",
+        "work_log": "የስራ መዝገብ",
+        "users": "የአስተዳዳሪ መለያዎች",
+        "logout": "ውጣ",
+        "search": "የአስተዳደር መረጃ ይፈልጉ...",
+        "active": "ንቁ",
+        "operator": "ኦፕሬተር",
+        "save": "ለውጦችን አስቀምጥ",
+        "cancel": "ሰርዝ",
+        "loading": "በመጫን ላይ..."
+    },
+    "auth": {
+        "login_title": "የአስተዳደር ፈቃድ",
+        "login_subtitle": "ወደ ስራዎ በደህና ይግቡ።",
+        "username": "የስርዓት ተጠቃሚ ስም",
+        "password": "የመግቢያ የይለፍ ቃል",
+        "login_button": "ይግቡ"
+    },
+    "dashboard": {
+        "title": "የንግድ መረጃ",
+        "subtitle": "የሱቅዎን ሁኔታ በቀጥታ ይመልከቱ።",
+        "gross_revenue": "ጠቅላላ የሱቅ ገቢ",
+        "total_commissions": "የባርበር ኮሚሽኖች",
+        "net_income": "የሱቅ የተጣራ ገቢ",
+        "total_expenses": "ጠቅላላ ወጪዎች",
+        "daily_revenue": "የዕለት ገቢ",
+        "active_barbers": "ንቁ ሰራተኞች",
+        "services_today": "የዛሬ አገልግሎቶች",
+        "catalogue_size": "የአገልግሎቶች ብዛት",
+        "live_pulse": "የቀጥታ ስራ",
+        "revenue_trajectory": "የገቢ ሁኔታ"
+    },
+    "work_log": {
+        "title": "የስራ መዝገብ",
+        "subtitle": "የተከናወኑ አገልግሎቶች ዝርዝር መዝገብ።",
+        "time_date": "ቀን እና ሰዓት",
+        "personnel": "ሰራተኛ",
+        "treatment": "አገልግሎት",
+        "gross_price": "ጠቅላላ ዋጋ",
+        "commission": "ኮሚሽን",
+        "shop_share": "የሱቅ ድርሻ",
+        "status": "ሁኔታ",
+        "recorded": "ተመዝግቧል"
+    },
+    "pos": {
+        "title": "የሽያጭ ተርሚናል",
+        "subtitle": "አዲስ ሽያጭ በከፍተኛ ጥንቃቄ ይመዝግቡ።",
+        "customer": "የደንበኛ ስም",
+        "select_service": "አገልግሎት ይምረጡ",
+        "select_barber": "ባርበር ይምረጡ",
+        "add_line": "አገልግሎት ጨምር",
+        "cart_summary": "የሽያጭ ማጠቃለያ",
+        "empty_cart": "ምንም አገልግሎት አልተመረጠም",
+        "total_payable": "ጠቅላላ የሚከፈል",
+        "process": "ሽያጩን አጠናቅ",
+        "success": "ሽያጩ በተሳካ ሁኔታ ተመዝግቧል።"
+    },
+    "employees": {
+        "title": "የሰራተኞች አስተዳደር",
+        "subtitle": "የባርበር እና የሌሎች ሰራተኞችን መረጃ ያስተዳድሩ።",
+        "onboard": "አዲስ ሰራተኛ",
+        "active_duty": "በስራ ላይ",
+        "table": {
+            "identity": "የሰራተኛ ስም",
+            "role": "ስራ እና ፈቃድ",
+            "com_rate": "የኮሚሽን መጠን",
+            "contact": "ስልክ",
+            "status": "ሁኔታ",
+            "actions": "ተግባራት"
+        },
+        "modal": {
+            "title_create": "አዲስ ባለሙያ መዝግብ",
+            "title_edit": "የሰራተኛ መረጃ",
+            "subtitle_create": "አዲስ ባለሙያ ወደ ስርዓቱ ያስገቡ።",
+            "subtitle_edit": "የዚህን ሰራተኛ መረጃ ያሻሽሉ።",
+            "label_name": "ሙሉ ስም",
+            "label_role": "የስራ ድርሻ",
+            "label_com": "የኮሚሽን መጠን (%)",
+            "label_phone": "የስልክ ቁጥር",
+            "label_status": "የስራ ሁኔታ",
+            "button_create": "ምዝገባውን አጠናቅ",
+            "button_edit": "መረጃውን አሻሽል"
+        },
+        "roles": {
+            "barber": "ማስተር ባርበር",
+            "cashier": "ካሺየር",
+            "admin": "ሲስተም አስተዳዳሪ"
+        }
+    },
+    "services": {
+        "title": "የአገልግሎቶች ዝርዝር",
+        "subtitle": "የሚሰጡ አገልግሎቶችን እና ዋጋዎችን ይግለጹ።",
+        "add": "አዲስ አገልግሎት",
+        "active_count": "ንቁ አገልግሎቶች",
+        "table": {
+            "service": "የአገልግሎት ስም",
+            "category": "ምድብ",
+            "price": "መነሻ ዋጋ",
+            "com_split": "የኮሚሽን ድርሻ",
+            "status": "ሁኔታ"
+        }
+    },
+    "expenses": {
+        "title": "የወጪዎች መዝገብ",
+        "subtitle": "የሱቅ የስራ ማስኬጃ ወጪዎችን ይከታተሉ።",
+        "add": "ወጪ መዝግብ",
+        "monthly_total": "የወር ጠቅላላ ወጪ",
+        "table": {
+            "date": "ቀን",
+            "description": "መግለጫ",
+            "category": "ምድብ",
+            "amount": "መጠን",
+            "recorded_by": "መዝጋቢ"
+        }
+    },
+    "payroll": {
+        "title": "የሰራተኞች ክፍያ",
+        "subtitle": "የባርበር ኮሚሽኖችን ኦዲት ያድርጉ እና ይክፈሉ።",
+        "pending_total": "ጠቅላላ ያልተከፈለ ኮሚሽኖች",
+        "issue_payout": "ክፍያ ፈጽም",
+        "cards": {
+            "accrued": "ጠቅላላ የተጠራቀመ",
+            "paid": "ጠቅላላ የተከፈለ",
+            "pending": "የሚቀረው ክፍያ"
+        }
+    },
+    "users": {
+        "title": "የአስተዳዳሪ መለያዎች",
+        "subtitle": "የስርዓት መግቢያ እና የአስተዳደር ፈቃዶችን ያስተካክሉ።",
+        "setup_needed": "ምዝገባ ያስፈልገዋል",
+        "encrypted": "የተጠበቀ",
+        "table": {
+            "profile": "የተጠቃሚ መገለጫ",
+            "auth": "የመግቢያ ሁኔታ",
+            "authority": "የፈቃድ ደረጃ"
+        }
+    }
+}

@@ -1,0 +1,66 @@
+# ==================================
+# ROOT LEVEL
+# ==================================
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files
+tmp/
+temp/
+.cache/
+
+# ==================================
+# BACKEND (Node / Express)
+# ==================================
+
+backend/node_modules/
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/pnpm-debug.log*
+
+# Uploaded files (if any)
+backend/uploads/
+
+# ==================================
+# FRONTEND (React)
+# ==================================
+
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/coverage/
+
+frontend/.env
+frontend/.env.*
+
+# ==================================
+# DATABASE
+# ==================================
+
+# MySQL dump files (optional)
+*.sql
+*.sql.gz
+
+# ==================================
+# TESTING
+# ==================================
+
+coverage/
